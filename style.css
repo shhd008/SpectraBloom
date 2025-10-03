@@ -1,0 +1,50 @@
+body {
+  font-family: "Cairo", sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+  background: #f4f9f4;
+  color: #333;
+}
+
+header {
+  background: #2e7d32;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.plant-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  background: white;
+  display: inline-block;
+  width: 250px;
+  vertical-align: top;
+  text-align: center;
+}
+
+.plant-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.btn {
+  display: inline-block;
+  background: #2e7d32;
+  color: white;
+  padding: 8px 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+}
